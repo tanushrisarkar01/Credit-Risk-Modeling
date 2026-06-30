@@ -1,0 +1,24 @@
+{
+  "project_title": "Credit Risk Modeling using Machine Learning with SMOTE and SHAP",
+  "dataset": "German Credit Dataset",
+  "rows": 1000,
+  "columns": 22,
+  "target_original": "Credit_Risk: 1=Good Credit, 0=Bad Credit",
+  "target_model": "Risk_Label: 1=Bad Credit/High Risk, 0=Good Credit/Low Risk",
+  "best_model": "Random Forest",
+  "best_model_metrics": {
+    "Model": "Random Forest",
+    "Accuracy": 0.735,
+    "Precision": 0.5660377358490566,
+    "Recall": 0.5,
+    "F1 Score": 0.5309734513274337,
+    "ROC-AUC": 0.7726190476190476
+  },
+  "models_used": [
+    "Logistic Regression",
+    "Decision Tree",
+    "Random Forest"
+  ],
+  "imbalance_handling": "SMOTE",
+  "explainability": "SHAP"
+}
